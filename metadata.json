@@ -1,0 +1,10 @@
+{
+  "name": "Remix Shams English Learning",
+  "description": "Interactive English learning tutor with live grammar correction, speaking practice, voice playback, roleplay scenarios, vocabulary labs, complete grammar curriculum, daily lessons, and progress tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
